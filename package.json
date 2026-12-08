@@ -1,0 +1,39 @@
+{
+  "name": "@freightbenchmarks/import-duty-calculator",
+  "version": "1.0.0",
+  "description": "Duty, merchandise processing fee, harbor maintenance fee and customs bond amount on a US customs entry, as pure functions.",
+  "license": "GPL-3.0-only",
+  "author": "Freight Benchmarks (https://freightbenchmarks.com/)",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "customs-fees.example.json"
+  ],
+  "scripts": {
+    "test": "node test/index.test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Freight-Benchmarks/import-duty-calculator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Freight-Benchmarks/import-duty-calculator/issues"
+  },
+  "homepage": "https://freightbenchmarks.com/import-duty-calculator/",
+  "keywords": [
+    "import duty",
+    "customs",
+    "tariff",
+    "merchandise processing fee",
+    "mpf",
+    "harbor maintenance fee",
+    "hmf",
+    "customs bond",
+    "cbp",
+    "us imports",
+    "calculator"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}
